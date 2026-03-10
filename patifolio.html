@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:#020617;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+max-width:600px;
+margin-bottom:20px;
+}
+
+.btn{
+background:#38bdf8;
+color:black;
+padding:10px 20px;
+border:none;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:80px 10%;
+}
+
+.about{
+background:#020617;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+.card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.contact{
+text-align:center;
+background:#020617;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
+
+body{
+background-image: url('https://wallpapers-clan.com/wp-content/uploads/2023/10/hxh-killua-zoldyck-anime-desktop-wallpaper-preview.jpg');
+ background-repeat: no-repeat; 
+ background-size: auto;
+ }
+ </style>
+
+</head>
+<body>
+
+<header>
+<h1>MyPortfolio</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#Skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>Hello, I'm <span>Patricia Mae L. Alcedo</span></h2>
+<p>I'm a aspiring web developer who want to creates modern and responsive websites using HTML, CSS and JavaScript in the future.</p>
+<a href="#projects" class="btn">View My Skills</a>
+</section>
+
+<section class="about" id="about">
+<h2>About Me</h2>
+<p>
+I'm a senior highschool student.Who wants to learn different types of codes that could help me to be a skilled programmer in the future.
+</p>
+</section>
+
+<section id="projects">
+<h2>My Skills</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Skill 1</h3>
+<p>I'm a very persistent person, because even though I'm having difficulty in terms coding, I still want to learn and be skilled at it.</p>
+</div>
+
+<div class="card">
+<h3>Skill 2</h3>
+<p>I am able to perform, manage myself, and pass our project during stressful and overwhelming situations.</p>
+</div>
+
+<div class="card">
+<h3>Skill 3</h3>
+<p>I'm a hardworking person, I seach about codings so that I can practice and learned new skills in term of coding.</p>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Me</h2>
+<p>Email:patriciamaealcedo17@gmail.com</p>
+<p>Phone No.09558646964</p>
+</section>
+
+<footer>
+<p>Patricia Mae L. Alcedo.
+	11 ict-zuckerberg
+ </p>
+</footer>
+
+</body>
+</html>
